@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://trin13fird.github.io/ayx-cnwebs-com/sitemap.xml
